@@ -11,9 +11,10 @@ A donation integrity platform for mosques, built by a team of two around a Raspb
 - **Device security:** the box signs events with HMAC-SHA256; each message carries a timestamp and one-time id, so captured messages cannot be replayed; the server re-checks photo hashes
 - **Access control:** JWT auth, four roles, per-institution isolation, separation of duties, two-person approval for spending, login throttling
 - **Evidence storage:** photos kept in private cloud storage (Cloudflare R2)
-- **Stack:** Python, FastAPI, SQLAlchemy, Alembic, PostgreSQL/SQLite, React Native (Expo), Raspberry Pi 5
+- **Stack:** Python, FastAPI, SQLAlchemy, Alembic, PostgreSQL (Neon)/SQLite, Render, React Native (Expo), Raspberry Pi 5
 - **Testing:** 211 automated tests, including tamper, replay and cross-tenant access cases
-- **Status:** backend and Android app working; box sensor readings are simulated in the demo and the cloud deployment has not run in production yet
+- **Deployment:** live on Render, with Neon PostgreSQL and private Cloudflare R2 storage
+- **Status:** backend and Android app working; box sensor readings are simulated in the demo
 
 ## Security Tools
 | Project | What it does |
