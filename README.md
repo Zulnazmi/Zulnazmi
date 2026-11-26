@@ -1,39 +1,41 @@
 # Hi, I'm Zul 👋
 
-**Aspiring penetration tester** building hands-on security skills through tooling, labs, and a security-focused final year project. Currently looking for a **cybersecurity internship**.
+Final-year **Network & Security** student at IIUM, interested in **security operations, network security and penetration testing**. I build things to understand how they break: security tools in Python, a tamper-evident ledger for my final year project, and home labs.
 
-## What I'm focused on
-- Offensive security: reconnaissance, web enumeration, and learning the full pentest workflow
-- Writing security tools in Python to understand how common scanners work under the hood
-- Clear technical documentation and reporting, since findings only matter if they can be communicated
+📌 **Looking for a 6-month internship, 22 Feb – 20 Aug 2027** (SOC, security engineering, network or penetration testing roles, Klang Valley).
 
 ## Final Year Project: [AmanahTrack](https://github.com/Zulnazmi/amanahtrack)
-A donation integrity platform for mosques, built around a Raspberry Pi 5 smart donation box. It records donations in a **tamper-evident SHA-256 hash-chain ledger**, enforces Shariah fund-spending rules, and lets a committee review photo-backed alerts and verify evidence in a mobile app.
+A donation integrity platform for mosques, built by a team of two around a Raspberry Pi 5 smart donation box. Shariah fund-spending rules are enforced by the ledger engine itself, and every record is sealed so tampering can be detected.
 
-- **Tamper detection:** any edit to a ledger entry, alert, or evidence photo is detected and traced to the exact entry
-- **Signed device messaging:** the box signs events with HMAC-SHA256; the server re-verifies signatures and photo hashes
-- **Access control:** JWT auth, four roles, per-institution data isolation, and separation of duties
-- **Stack:** Python, FastAPI, SQLAlchemy, React Native (Expo), Raspberry Pi 5
-- **Testing:** 37 automated tests, including tamper and cross-tenant access cases
-- **Status:** backend and mobile app complete; box readings are simulated in the demo, and live sensor streaming is in progress
+- **Tamper evidence:** ledger entries and alerts are sealed in a SHA-256 hash chain; verification names the exact entry that was changed
+- **Device security:** the box signs events with HMAC-SHA256; each message carries a timestamp and one-time id, so captured messages cannot be replayed; the server re-checks photo hashes
+- **Access control:** JWT auth, four roles, per-institution isolation, separation of duties, two-person approval for spending, login throttling
+- **Evidence storage:** photos kept in private cloud storage (Cloudflare R2)
+- **Stack:** Python, FastAPI, SQLAlchemy, Alembic, PostgreSQL/SQLite, React Native (Expo), Raspberry Pi 5
+- **Testing:** 211 automated tests, including tamper, replay and cross-tenant access cases
+- **Status:** backend and Android app working; box sensor readings are simulated in the demo and the cloud deployment has not run in production yet
 
 ## Security Tools
 | Project | What it does |
 |---|---|
 | [port-scanner](https://github.com/Zulnazmi/port-scanner) | Multithreaded TCP port scanner with service detection and banner grabbing |
 | [dir-enum](https://github.com/Zulnazmi/dir-enum) | Web directory/file enumerator with soft-404 detection and redirect reporting |
-| [log-analyzer](https://github.com/Zulnazmi/log-analyzer) | Defensive SSH auth-log analyzer that detects brute force, password spraying, and possible compromise |
+| [log-analyzer](https://github.com/Zulnazmi/log-analyzer) | Defensive SSH auth-log analyzer that detects brute force, password spraying and possible compromise |
 
 All three are dependency-free Python, include unit tests, and are documented with usage and limitations.
 
 ## Tech
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat&logo=raspberrypi&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-## Next up
-- Hands-on labs on TryHackMe and Hack The Box
-- Web application vulnerabilities (OWASP Top 10)
-- Network fundamentals and traffic analysis
+## Working on now (Dec 2026)
+- **SOC home lab:** Wazuh SIEM watching Windows and Linux machines, attacked from Kali, with detection write-ups
+- **Network security lab:** pfSense firewall with segmented networks, firewall rules and a WireGuard VPN
+- **Certification:** ISC2 Certified in Cybersecurity (CC) and the TryHackMe SOC Level 1 path
 
 ## Ethics
 All tools and testing are done only on systems I own or have explicit permission to test.
