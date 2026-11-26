@@ -25,6 +25,10 @@ A donation integrity platform for mosques, built by a team of two around a Raspb
 
 All three are dependency-free Python, include unit tests, and are documented with usage and limitations.
 
+## Certifications
+- ✅ Cisco Networking Academy: **CCNA Enterprise Networking, Security, and Automation** (Feb 2026)
+- ✅ Cisco Networking Academy: **CCNA Switching, Routing, and Wireless Essentials** (Feb 2026)
+
 ## Tech
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
