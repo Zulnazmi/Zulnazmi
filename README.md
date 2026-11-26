@@ -36,7 +36,7 @@ All three are dependency-free Python, include unit tests, and are documented wit
 ## Working on now (Dec 2026)
 - **SOC home lab:** Wazuh SIEM watching Windows and Linux machines, attacked from Kali, with detection write-ups
 - **Network security lab:** pfSense firewall with segmented networks, firewall rules and a WireGuard VPN
-- **Certification:** ISC2 Certified in Cybersecurity (CC) and the TryHackMe SOC Level 1 path
+- **Certifications:** Cisco Networking Academy Junior Cybersecurity Analyst path and Fortinet Certified Fundamentals (FCF) in Cybersecurity
 
 ## Ethics
 All tools and testing are done only on systems I own or have explicit permission to test.
